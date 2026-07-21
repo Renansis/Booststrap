@@ -1,0 +1,14 @@
+@media screen and (max-width:1005){
+    .collapse {
+        display: none;
+    }
+    .navbar-brand{
+        text-align: center;
+    }
+    .form-select{
+        display: none;
+    }
+    .imagem{
+        display: none;
+    }
+}
